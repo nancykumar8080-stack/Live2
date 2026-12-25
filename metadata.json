@@ -1,0 +1,6 @@
+{
+  "name": "PulseCast",
+  "description": "Mobile gaming live streaming studio, custom stream overlays, squad clubs, and real-time room chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
